@@ -1,21 +1,25 @@
 ---
 title: A Simple Sunday Home Reset Routine for a Clutter-Free Week
-date: '2026-11-29'
+date: 2026-11-29
+updated: 2026-12-04
+description: >-
+  Try a flexible Sunday home reset that clears daily surfaces, prepares supplies
+  and makes the next week feel easier without a long cleaning checklist.
 category: Lifestyle
-description: Try a flexible Sunday home reset that clears daily surfaces, prepares supplies and makes the next week feel easier without a long cleaning checklist.
-published: false
-featured: false
-publish_at: "2026-11-29T22:00:00Z"
+image: /uploads/simple-sunday-home-reset-routine-hero.webp
+image_alt: >-
+  AI-generated styling illustration: Tidy cream sofa, folded textiles, blanket
+  basket and wooden coffee table tray
+featured: true
+published: true
+publish_at: 2026-11-29T22:00:00Z
 publication_approved: true
+campaign_id: simple-sunday-home-reset-routine
 image_rights_confirmed: true
 auto_release_related_products: true
-campaign_id: simple-sunday-home-reset-routine
 related_products:
-- hanobe-round-wood-tray
-image: "/uploads/simple-sunday-home-reset-routine-hero.webp"
-image_alt: "AI-generated styling illustration: Tidy cream sofa, folded textiles, blanket basket and wooden coffee table tray"
+  - hanobe-round-wood-tray
 ---
-
 A Sunday reset is useful when it reduces Monday morning friction. It does not have to be a deep clean, a complicated routine or a perfectly staged house. Choose the tasks that make your own week easier and skip those that do not matter.
 
 **Affiliate disclosure:** As an Amazon Associate I earn from qualifying purchases. This guide includes curated recommendations; you can use the ideas with things you already own. Any generated illustrations used with this guide are illustrative, not exact product photographs or evidence of hands-on testing.
