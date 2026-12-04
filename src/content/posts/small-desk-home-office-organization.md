@@ -1,22 +1,26 @@
 ---
 title: 7 Home Office Organization Ideas for a Small Desk
-date: '2026-11-27'
+date: 2026-11-27
+updated: 2026-12-04
+description: >-
+  Make a small home-office desk easier to work at with seven ideas for paper,
+  stationery, cables and a clear work zone.
 category: Home Organization
-description: Make a small home-office desk easier to work at with seven ideas for paper, stationery, cables and a clear work zone.
-published: false
-featured: false
-publish_at: "2026-11-27T14:00:00Z"
+image: /uploads/small-desk-home-office-organization-hero.webp
+image_alt: >-
+  AI-generated styling illustration: Wooden desk with laptop, stationery
+  organizer, brass lamp and plants
+featured: true
+published: true
+publish_at: 2026-11-27T14:00:00Z
 publication_approved: true
+campaign_id: small-desk-home-office-organization
 image_rights_confirmed: true
 auto_release_related_products: true
-campaign_id: small-desk-home-office-organization
 related_products:
-- iris-usa-compact-desktop-organizer
-- vtopmart-clear-stackable-drawers
-image: "/uploads/small-desk-home-office-organization-hero.webp"
-image_alt: "AI-generated styling illustration: Wooden desk with laptop, stationery organizer, brass lamp and plants"
+  - iris-usa-compact-desktop-organizer
+  - vtopmart-clear-stackable-drawers
 ---
-
 A small desk can support focused work if everything on it has a job. Begin with the space your hands and equipment actually need, rather than filling empty corners with storage. A few small changes can keep supplies accessible without turning the desk into a display shelf.
 
 **Affiliate disclosure:** As an Amazon Associate I earn from qualifying purchases. This guide includes curated recommendations; you can use the ideas with things you already own. Any generated illustrations used with this guide are illustrative, not exact product photographs or evidence of hands-on testing.
