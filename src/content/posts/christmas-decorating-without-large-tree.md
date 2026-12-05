@@ -1,23 +1,27 @@
 ---
 title: Elegant Christmas Decorating Ideas Without a Large Tree
-date: '2026-11-28'
+date: 2026-11-28
+updated: 2026-12-04
+description: >-
+  Create a warm Christmas atmosphere in a small home with compact seasonal
+  arrangements, textiles and safe, subtle lighting instead of a large tree.
 category: Lifestyle
-description: Create a warm Christmas atmosphere in a small home with compact seasonal arrangements, textiles and safe, subtle lighting instead of a large tree.
-published: false
-featured: false
-publish_at: "2026-11-28T22:00:00Z"
+image: /uploads/christmas-decorating-without-large-tree-hero.webp
+image_alt: >-
+  AI-generated styling illustration: Seasonal console with berry branches,
+  evergreen sprigs, ceramic vases, pinecone and candle
+featured: true
+published: true
+publish_at: 2026-11-28T22:00:00Z
 publication_approved: true
+campaign_id: christmas-decorating-without-large-tree
 image_rights_confirmed: true
 auto_release_related_products: true
-campaign_id: christmas-decorating-without-large-tree
 related_products:
-- lvases-snuggle-ceramic-vase-set
-- miulee-cream-slubby-pillow-covers
-- warmplants-artificial-olive-tree-4ft
-image: "/uploads/christmas-decorating-without-large-tree-hero.webp"
-image_alt: "AI-generated styling illustration: Seasonal console with berry branches, evergreen sprigs, ceramic vases, pinecone and candle"
+  - lvases-snuggle-ceramic-vase-set
+  - miulee-cream-slubby-pillow-covers
+  - warmplants-artificial-olive-tree-4ft
 ---
-
 A large Christmas tree is not the only way to make a small home feel festive. Choose two or three places where seasonal greenery, a warm light and a quiet color palette can create atmosphere while leaving the room easy to live in.
 
 **Affiliate disclosure:** As an Amazon Associate I earn from qualifying purchases. This guide includes curated recommendations; you can use the ideas with things you already own. Any generated illustrations used with this guide are illustrative, not exact product photographs or evidence of hands-on testing.

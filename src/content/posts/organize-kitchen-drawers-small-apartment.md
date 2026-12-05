@@ -1,21 +1,26 @@
 ---
 title: How to Organize Kitchen Drawers in a Small Apartment
-date: '2026-11-27'
+date: 2026-11-27
+updated: 2026-12-04
+description: >-
+  Make limited kitchen drawers work harder with measurement-led dividers,
+  cooking zones and simple storage habits.
 category: Home Organization
-description: Make limited kitchen drawers work harder with measurement-led dividers, cooking zones and simple storage habits.
-published: false
-featured: false
-publish_at: "2026-11-27T18:00:00Z"
+image: /uploads/organize-kitchen-drawers-small-apartment-hero.webp
+image_alt: >-
+  AI-generated styling illustration: An organized kitchen drawer with a bamboo
+  divider tray holding utensils, measuring tools, spices, and kitchen essentials
+  in a clean bright apartment kitchen.
+featured: true
+published: true
+publish_at: 2026-11-27T18:00:00Z
 publication_approved: true
+campaign_id: organize-kitchen-drawers-small-apartment
 image_rights_confirmed: true
 auto_release_related_products: true
-campaign_id: organize-kitchen-drawers-small-apartment
 related_products:
-- pipishell-bamboo-drawer-organizer
-image: "/uploads/organize-kitchen-drawers-small-apartment-hero.webp"
-image_alt: "AI-generated styling illustration: An organized kitchen drawer with a bamboo divider tray holding utensils, measuring tools, spices, and kitchen essentials in a clean bright apartment kitchen."
+  - pipishell-bamboo-drawer-organizer
 ---
-
 Kitchen drawers are valuable in a small apartment because they hide the tools you use every day without occupying counter space. Start with what you cook and how you reach for it. The right layout can be made from containers you already own.
 
 **Affiliate disclosure:** As an Amazon Associate I earn from qualifying purchases. This guide includes curated recommendations; you can use the ideas with things you already own. Any generated illustrations used with this guide are illustrative, not exact product photographs or evidence of hands-on testing.

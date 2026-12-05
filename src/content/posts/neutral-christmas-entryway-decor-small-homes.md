@@ -1,23 +1,28 @@
 ---
 title: 7 Neutral Christmas Entryway Decorating Ideas for Small Homes
-date: '2026-11-27'
+date: 2026-11-27
+updated: 2026-12-04
+description: >-
+  Decorate a small entryway for Christmas with seven restrained neutral styling
+  ideas that keep doors, hooks and walkways functional.
 category: Lifestyle
-description: Decorate a small entryway for Christmas with seven restrained neutral styling ideas that keep doors, hooks and walkways functional.
-published: false
-featured: false
-publish_at: "2026-11-27T22:00:00Z"
+image: /uploads/neutral-christmas-entryway-decor-small-homes-hero.webp
+image_alt: >-
+  AI-generated styling illustration: A neutral Christmas entryway with a wood
+  console table, wreath, lantern candle, woven basket, soft ribbons, and warm
+  festive lighting in a small home.
+featured: true
+published: true
+publish_at: 2026-11-27T22:00:00Z
 publication_approved: true
+campaign_id: neutral-christmas-entryway-decor-small-homes
 image_rights_confirmed: true
 auto_release_related_products: true
-campaign_id: neutral-christmas-entryway-decor-small-homes
 related_products:
-- kate-laurel-hutton-round-wood-mirror
-- umbra-sticks-espresso-coat-rack
-- hanobe-round-wood-tray
-image: "/uploads/neutral-christmas-entryway-decor-small-homes-hero.webp"
-image_alt: "AI-generated styling illustration: A neutral Christmas entryway with a wood console table, wreath, lantern candle, woven basket, soft ribbons, and warm festive lighting in a small home."
+  - kate-laurel-hutton-round-wood-mirror
+  - umbra-sticks-espresso-coat-rack
+  - hanobe-round-wood-tray
 ---
-
 Holiday decorating in a small entryway works best when it leaves room for the things the doorway must handle every day: shoes, keys, coats and visitors. Instead of adding furniture, work with the existing surfaces and repeat a few warm seasonal textures.
 
 **Affiliate disclosure:** As an Amazon Associate I earn from qualifying purchases. This guide includes curated recommendations; you can use the ideas with things you already own. Any generated illustrations used with this guide are illustrative, not exact product photographs or evidence of hands-on testing.
