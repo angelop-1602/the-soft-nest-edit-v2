@@ -1,22 +1,24 @@
 ---
-title: "How to Decorate a Small Home for Christmas Without Losing Living Space"
-date: 2026-12-06
+title: How to Decorate a Small Home for Christmas Without Losing Living Space
+date: 2026-12-05
 category: Small Spaces
-description: "Plan small-space Christmas decorations with measured tree footprints, clear walking routes, realistic room layouts and practical holiday safety tips."
+description: Plan small-space Christmas decorations with measured tree footprints, clear walking routes, realistic room layouts and practical holiday safety tips.
 image: /uploads/small-space-christmas-decorating-guide-hero.webp
-image_alt: "AI-generated illustration of a compact Christmas living room with a slim evergreen, cream sofa, wooden tray and open passage toward a doorway"
+image_alt: AI-generated illustration of a compact Christmas living room with a slim evergreen, cream sofa, wooden tray and open passage toward a doorway
 published: true
 featured: true
 campaign_id: small-space-christmas-decorating-guide
-publish_at: "2026-12-06T14:00:00Z"
+publish_at: 2026-11-30T14:00:00Z
 publication_approved: true
 image_rights_confirmed: true
-auto_release_related_products: true
+auto_release_related_products: false
 related_products:
   - hanobe-round-wood-tray
   - luminara-ivory-flameless-pillar
   - miulee-cream-slubby-pillow-covers
   - lvases-snuggle-ceramic-vase-set
+editorial_date: 2026-11-30
+released_at: 2026-12-05T15:09:36Z
 ---
 
 A small home can feel wonderfully festive without becoming difficult to live in. The trick is to plan the space before choosing the decorations: reserve the routes you already use, measure the actual footprint of anything new, and replace rather than accumulate objects on everyday surfaces. A tree that looks narrow in a photograph may still interfere with a door, a chair or the route from your kitchen to the sofa.

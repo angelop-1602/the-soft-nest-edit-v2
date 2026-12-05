@@ -1,18 +1,14 @@
 ---
 title: "Wool vs Jute vs Synthetic Rugs: Which Material Is Best for Your Home?"
-date: 2026-12-07
+date: 2026-12-05
 updated: 2026-12-05
-description: >-
-  Compare wool, jute, polyester, polypropylene and nylon rugs by construction,
-  moisture, durability and realistic cleaning requirements.
+description: Compare wool, jute, polyester, polypropylene and nylon rugs by construction, moisture, durability and realistic cleaning requirements.
 category: Living Room
 image: /uploads/wool-vs-jute-vs-synthetic-rugs-hero.webp
-image_alt: >-
-  AI-generated editorial illustration of cream wool-like, golden jute-like and
-  olive patterned rug samples on an oak table
+image_alt: AI-generated editorial illustration of cream wool-like, golden jute-like and olive patterned rug samples on an oak table
 featured: true
 published: true
-publish_at: 2026-12-07T16:00:00Z
+publish_at: 2026-12-01T16:00:00Z
 publication_approved: true
 campaign_id: wool-vs-jute-vs-synthetic-rugs
 image_rights_confirmed: true
@@ -20,6 +16,8 @@ auto_release_related_products: false
 related_products:
   - soalmost-beige-vintage-rug-9x12
   - lahome-moroccan-runner-2x6
+editorial_date: 2026-12-01
+released_at: 2026-12-05T15:09:36Z
 ---
 A rug can look wonderful in a product photograph and still be the wrong rug for a home with muddy shoes, a shedding dog, a toddler or an awkward laundry room. The choice between wool, jute and synthetic rugs is really a choice between different combinations of surface feel, construction, cleaning demands and the way your family uses the room.
 

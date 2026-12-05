@@ -14,5 +14,5 @@ const photo = localJournalPhoto(p.image);
     {photo ? <EditorialImage {photo} sizes="(max-width: 530px) 92vw, (max-width: 700px) 46vw, 30vw" alt={p.image_alt || p.title} /> : p.image ? <JournalImage src={p.image} alt={p.image_alt || p.title} sizes="(max-width: 530px) 92vw, (max-width: 700px) 46vw, (max-width: 1432px) 30vw, 440px" /> : <div class="journal-fallback" aria-hidden="true">✳</div>}
     <span class="journal-arrow" aria-hidden="true">↗</span>
   </a>
-  <div class="journal-details"><span class="eyebrow">{p.category} <span class="dot">·</span> {dateDisplay(p.date)}</span><h3><a href={`/journal/${post.id}/`}>{p.title}</a></h3><p>{p.description}</p><a class="text-link" href={`/journal/${post.id}/`}>Read the story ↗</a></div>
+  <div class="journal-details"><span class="eyebrow">{p.category} <span class="dot">·</span> {p.editorial_date ? `${dateDisplay(p.editorial_date)} edit` : dateDisplay(p.date)}</span><h3><a href={`/journal/${post.id}/`}>{p.title}</a></h3><p>{p.description}</p><a class="text-link" href={`/journal/${post.id}/`}>Read the story ↗</a></div>
 </article>

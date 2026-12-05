@@ -29,6 +29,10 @@ content:
         required: true
         options:
           format: yyyy-MM-dd
+      - name: editorial_date
+        label: Original editorial day (optional; not the publication date)
+        type: date
+        required: false
       - name: updated
         label: Last substantive update (optional)
         type: date

@@ -9,7 +9,26 @@ concurrency:
   group: soft-nest-production-scheduler
   cancel-in-progress: false
 jobs:
+  configuration:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Explain scheduler configuration (no secrets printed)
+        env:
+          ENABLED: ${{ vars.SCHEDULER_ENABLED == 'true' }}
+          HOOK_PRESENT: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK_URL != '' }}
+        run: |
+          if [ "$GITHUB_REF" != 'refs/heads/main' ]; then
+            echo '::notice::Only main is eligible for release.'
+          elif [ "$ENABLED" != 'true' ]; then
+            echo '::warning::Release disabled. Set repository Actions variable SCHEDULER_ENABLED to true to opt in.'
+          elif [ "$HOOK_PRESENT" != 'true' ]; then
+            echo '::error::Cloudflare deploy hook secret is missing.'
+            exit 1
+          else
+            echo 'Scheduler enabled; deployment hook is configured (value not displayed).'
+          fi
   release:
+    needs: configuration
     if: github.ref == 'refs/heads/main' && vars.SCHEDULER_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40

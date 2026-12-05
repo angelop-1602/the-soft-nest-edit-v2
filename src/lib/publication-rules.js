@@ -53,7 +53,7 @@ export function releaseQueue(records, now, imageExists) {
     const d = record.data;
     if (!eligible(d) || !due(d,now)) continue;
     // Check the article itself before considering any inherited products.
-    const date = editorialDate(d.publish_at);
+    const date = editorialDate(d.editorial_date ? released_at : d.publish_at);
     if (!scheduleReady(d,now,imageExists)) { blocked.push(record); continue; }
     const candidateProducts = new Set(products), inherited = new Map();
     for (const ref of d.related_products ?? []) {

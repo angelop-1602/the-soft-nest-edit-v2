@@ -1,23 +1,25 @@
 ---
 title: "How to Decorate for Christmas Using What You Already Own: A $0 Styling Guide"
-date: 2026-12-06
+date: 2026-12-05
 category: Lifestyle
-description: "Decorate for Christmas without buying new decor. Restyle everyday objects with color, balance, texture, three before-and-after examples and a practical 60-minute plan."
+description: Decorate for Christmas without buying new decor. Restyle everyday objects with color, balance, texture, three before-and-after examples and a practical 60-minute plan.
 image: /uploads/christmas-decorating-using-what-you-own-hero.webp
-image_alt: "AI-generated styling illustration of a wood dining table with a garnet runner, everyday cream plates, a ceramic vase and saved ornaments"
+image_alt: AI-generated styling illustration of a wood dining table with a garnet runner, everyday cream plates, a ceramic vase and saved ornaments
 published: true
 featured: true
 publication_approved: true
 image_rights_confirmed: true
-publish_at: "2026-12-06T18:00:00Z"
+publish_at: 2026-11-30T18:00:00Z
 campaign_id: christmas-decorating-using-what-you-own
-auto_release_related_products: true
+auto_release_related_products: false
 related_products:
   - bedsure-knit-throw-blanket
   - solino-home-athena-red-garnet-runner
   - miulee-cream-slubby-pillow-covers
   - hanobe-round-wood-tray
   - lvases-snuggle-ceramic-vase-set
+editorial_date: 2026-11-30
+released_at: 2026-12-05T15:09:36Z
 ---
 
 If the Christmas box contains a handful of mismatched ornaments, last year's ribbon and a collection of decorations from different stages of your life, you already have a starting point. You do not need a coordinated new collection. What changes the feeling of a room is often the relationship between the objects, rather than the objects themselves.

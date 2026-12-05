@@ -1,20 +1,22 @@
 ---
 title: How to Choose the Right Rug Size for Your Living Room
-date: '2026-12-07'
+date: 2026-12-05
 description: Choose the right living room rug size with measured furniture layouts, rug size comparisons, practical calculations, material guidance and door clearance tips.
 category: Living Room
 image: /uploads/how-to-choose-living-room-rug-size-hero.webp
 image_alt: AI-generated styling illustration of cream sofa and two chairs arranged around a muted vintage-style rug on an oak floor
 featured: true
 published: true
-publish_at: '2026-12-07T14:00:00Z'
+publish_at: 2026-12-01T14:00:00Z
 publication_approved: true
 campaign_id: how-to-choose-living-room-rug-size
 image_rights_confirmed: true
-auto_release_related_products: true
+auto_release_related_products: false
 related_products:
-- soalmost-beige-vintage-rug-9x12
-- lahome-moroccan-runner-2x6
+  - soalmost-beige-vintage-rug-9x12
+  - lahome-moroccan-runner-2x6
+editorial_date: 2026-12-01
+released_at: 2026-12-05T15:09:36Z
 ---
 
 A living room rug can make a sofa and chairs feel like one conversation area, soften the sound of footsteps and introduce color without changing the furniture. But a rug chosen from a room-size chart alone can leave chair feet balanced on its edges, catch a door or make a perfectly good layout feel disconnected. The goal is not to buy the biggest rug you can afford. It is to identify the footprint your seating actually needs and choose a rug that works with the rest of your home.

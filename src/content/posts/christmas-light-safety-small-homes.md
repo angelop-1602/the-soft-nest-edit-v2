@@ -1,22 +1,21 @@
 ---
 title: "Christmas Light Safety for Small Homes: How to Decorate Without Overloading Your Outlets"
-date: 2026-12-06
+date: 2026-12-05
 category: Lifestyle
 description: "Plan safer Christmas lighting in a small apartment: read light-string labels, compare LED energy use, avoid overloaded outlets and route cords without trip hazards."
 image: /uploads/christmas-light-safety-small-homes-hero.webp
-image_alt: "AI-generated illustration of a compact living room at dusk with a slim illuminated Christmas tree, cream sofa and open floor area"
+image_alt: AI-generated illustration of a compact living room at dusk with a slim illuminated Christmas tree, cream sofa and open floor area
 published: true
 featured: true
 publication_approved: true
 image_rights_confirmed: true
 campaign_id: christmas-light-safety-small-homes
-publish_at: "2026-12-06T16:00:00Z"
-auto_release_related_products: true
+publish_at: 2026-11-30T16:00:00Z
+auto_release_related_products: false
 related_products:
   - luminara-ivory-flameless-pillar
-  - ge-staybright-warm-white-led-mini-lights
-  - ultrapro-grounded-mechanical-timer
-  - homekaren-battery-operated-christmas-wreath
+editorial_date: 2026-11-30
+released_at: 2026-12-05T15:09:36Z
 ---
 
 A small apartment can look beautifully festive with just a few points of warm light. The challenge is often not finding another strand of lights, but finding a sensible place to plug it in. The same outlet may serve a lamp, television and other household equipment. A cord stretched to a window may cross the only route out of the living room. A holiday display that looks tidy can conceal a damaged connection beneath a rug.
