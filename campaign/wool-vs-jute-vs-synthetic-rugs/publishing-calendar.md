@@ -1,0 +1,2 @@
+# Proposed distribution (US Eastern)
+Article Dec 7 2026 11 AM EST (16:00Z; Dec 8 midnight Manila), only if verified and scheduler works. Pin 01 Dec 7 afternoon; Pin 02 Dec 9; Pin 03 Dec 11; Pin 04 Dec 13. Instagram carousel Dec 8; Stories Dec 8–10; Facebook Dec 10; Reel Dec 12. All suggestions only. Delay all distribution until article route is live and correct; no actual Pin URL or metrics recorded.

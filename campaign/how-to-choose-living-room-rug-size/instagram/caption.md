@@ -1,0 +1,4 @@
+# Instagram carousel draft
+Measure the seats before the rug. In one 14 × 15 ft example, the same seating group has 0, 6 or 12 modeled leg-contact centers on three different rugs. Your own furniture and door clearances will differ. Save this guide for your next room refresh. Full guide through the link in bio when live. As an Amazon Associate I earn from qualifying purchases. #LivingRoomDesign #RugSize #SmallSpaceLiving #HomeDecorTips
+
+Slide alt text: 1 AI-generated neutral living room; 2 same-scale rug comparison; 3 sofa-width calculation; 4 sectional floor plan; 5 door-gap section; 6 measuring checklist. Stories: living-room illustration; comparison; purchase checklist with room for native link sticker. Use native story link only after article is live: https://thesoftnestedit.online/journal/how-to-choose-living-room-rug-size/

@@ -1,0 +1,1 @@
+Social drafts: see pinterest/pin-copy.md, instagram/caption.md, instagram/reel-storyboard.md and facebook/caption.md. Publish only after checking the article and any linked product routes. Disclosure retained. No scheduling performed.

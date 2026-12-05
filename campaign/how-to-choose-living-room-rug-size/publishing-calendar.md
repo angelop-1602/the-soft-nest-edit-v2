@@ -1,0 +1,2 @@
+# Proposed distribution (Eastern Time)
+Journal: Dec 7, 2026 9 AM EST (14:00 UTC), conditional on final approval and scheduler readiness. If missed, choose a new approved release time. Pin 1: after verified live release; Pin 2: +2 days; Pin 3: +4 days; Pin 4: +6 days. Instagram carousel and Facebook: after live verification; Stories/Reel on subsequent days. No external actions taken. Do not link to unpublished records.
