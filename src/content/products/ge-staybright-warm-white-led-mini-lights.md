@@ -27,7 +27,7 @@ publication_approved: true
 campaign_id: christmas-light-safety-small-homes
 reviewed_at: 2026-12-05
 featured: true
-status: draft
+status: approved
 published: true
 ---
 *As an Amazon Associate I earn from qualifying purchases.*
