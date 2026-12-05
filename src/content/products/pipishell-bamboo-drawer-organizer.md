@@ -28,6 +28,6 @@ publication_approved: true
 reviewed_at: 2026-11-25
 featured: true
 status: approved
-published: false
+published: true
 ---
 Editorial research: ASIN B07SRV3SN8. User confirmed supplied link tracking and selection on November 25, 2026. Independent listing details and illustration accuracy/rights remain subject to review. No hands-on testing claimed. Research: https://device.report/pipishell/pibct
